@@ -58,12 +58,12 @@ class _LoginScreenState extends State<LoginScreen> {
             hintText: 'Enter your email',
             prefixIcon: const Icon(Icons.email_outlined, color: Color(0xFF71717A), size: 18),
             filled: true,
-            fillColor: const Color(0xFFBF0000),
+            fillColor: const Color(0xFF004CBF),
             contentPadding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
             border: OutlineInputBorder(borderRadius: BorderRadius.circular(8), borderSide: const BorderSide(color: Color(0xFF27272A))),
             enabledBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(8), borderSide: const BorderSide(color: Color(0xFF27272A))),
             focusedBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(8), borderSide: const BorderSide(color: Color(
-                0xFFBF0000), width: 1.5)),
+                0xFF004CBF), width: 1.5)),
           ),
         ),
         actions: [
@@ -98,16 +98,18 @@ class _LoginScreenState extends State<LoginScreen> {
       border: OutlineInputBorder(borderRadius: BorderRadius.circular(8), borderSide: const BorderSide(color: Color(0xFF27272A))),
       enabledBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(8), borderSide: const BorderSide(color: Color(0xFF27272A))),
       focusedBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(8), borderSide: const BorderSide(color: Color(
-          0xFFBF0000), width: 1.5)),
-      errorBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(8), borderSide: const BorderSide(color: Color(0xFFEF4444))),
-      focusedErrorBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(8), borderSide: const BorderSide(color: Color(0xFFEF4444), width: 1.5)),
+          0xFF004CBF), width: 1.5)),
+      errorBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(8), borderSide: const BorderSide(color: Color(
+          0xFF002965))),
+      focusedErrorBorder: OutlineInputBorder(borderRadius: BorderRadius.circular(8), borderSide: const BorderSide(color: Color(
+          0xFF002965), width: 1.5)),
     );
   }
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color(0xFFBF0000),
+      backgroundColor: const Color(0xFF002965),
       body: SafeArea(
         child: Center(
           child: SingleChildScrollView(
@@ -147,7 +149,7 @@ class _LoginScreenState extends State<LoginScreen> {
                           child: ClipRRect(
                             borderRadius: BorderRadius.circular(8),
                             child: Image.asset(
-                              'assets/images/airtel_png.webp',
+                              'assets/images/telegram_png.webp',
                               fit: BoxFit.contain,
                               errorBuilder: (ctx, err, stack) => const Icon(Icons.lock_outline_rounded, color: Color(0xFF6366F1), size: 24),
                             ),
@@ -156,7 +158,7 @@ class _LoginScreenState extends State<LoginScreen> {
                       ),
                       const SizedBox(height: 16),
                       const Text(
-                        'Airtel Airfiber Router',
+                        'Telegram',
                         textAlign: TextAlign.center,
                         style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold, color: Color(0xFFFAFAFA)),
                       ),
@@ -235,7 +237,7 @@ class _LoginScreenState extends State<LoginScreen> {
                         child: ElevatedButton(
                           onPressed: _isLoading ? null : _handleLogin,
                           style: ElevatedButton.styleFrom(
-                            backgroundColor: const Color(0xFFBF0000),
+                            backgroundColor: const Color(0xFF004CBF),
                             foregroundColor: Colors.white,
                             shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
                           ),
